@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>PaperClock</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "@point-of-sale/receipt-printer-encoder": "https://cdn.jsdelivr.net/gh/NielsLeenheer/ReceiptPrinterEncoder@main/dist/receipt-printer-encoder.esm.js",
+          "@point-of-sale/webusb-receipt-printer": "https://cdn.jsdelivr.net/gh/NielsLeenheer/WebUSBReceiptPrinter@master/dist/webusb-receipt-printer.esm.js",
+          "@point-of-sale/webbluetooth-receipt-printer": "https://cdn.jsdelivr.net/gh/NielsLeenheer/WebBluetoothReceiptPrinter@main/dist/webbluetooth-receipt-printer.esm.js"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
